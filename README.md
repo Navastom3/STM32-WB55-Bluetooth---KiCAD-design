@@ -97,6 +97,22 @@ The Bluetooth module allows the STM32 to communicate wirelessly with another dev
 This section helped me understand how a communication module connects to a microcontroller through its power and signal connections.
 
 It also gave me more practice tracing signals through a schematic instead of only working with individual components on a breadboard.
+### Custom Symbol and 3D Model Assignment
+
+The tutorial also included creating a custom KiCad symbol for the **DLF162500LT-5028A1 RF filter**, since the exact component was not already available in the default library being used.
+
+Following this process helped me understand how a schematic symbol is connected to the actual component pinout instead of only relying on parts that already exist in KiCad.
+
+I also assigned the corresponding footprint and imported a STEP model for the component so it could be represented correctly in the PCB 3D viewer.
+
+This gave me some first experience with:
+
+* Creating and saving a custom KiCad symbol
+* Matching symbol pins to the component datasheet
+* Assigning a footprint to a custom component
+* Importing and assigning a STEP 3D model
+* Understanding the connection between the schematic symbol, physical footprint, and 3D representation
+
 
 ### Programming Interface
 
