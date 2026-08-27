@@ -4307,13 +4307,12 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Library:DLF162500LT-5028A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "https://www.mouser.ca/en/ProductDetail/TDK/DLF162500LT-5028A1?qs=U%2FZX79kHR%2FlwIbAISCs3qA%3D%3D&srsltid=AfmBOopucLwzTg-FdwReuyUGwN8U_Du9dktkNM5Caj3MGTM3H5WtzbiY"
@@ -4789,16 +4788,6 @@
 		)
 		(uuid "18c0ec3c-5571-4c85-9532-8f86082c56cb")
 	)
-	(text "SWD_CLK"
-		(exclude_from_sim no)
-		(at 122.682 111.252 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "1a314823-b590-4eeb-8fde-c8a529c153c5")
-	)
 	(text "UART_TXC"
 		(exclude_from_sim no)
 		(at 107.442 80.772 0)
@@ -4818,26 +4807,6 @@
 			)
 		)
 		(uuid "1bedb50f-331b-4f7b-a07f-af4826d58501")
-	)
-	(text "USB_D-"
-		(exclude_from_sim no)
-		(at 121.412 103.632 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "205ae191-9fb2-4a34-ae4f-15de5fd67eab")
-	)
-	(text "SWD_RESET"
-		(exclude_from_sim no)
-		(at 94.234 127.762 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "21bca69a-9c6e-4c73-912b-e9af24467142")
 	)
 	(text "(3.3V-1.8V)/220 = 7mA"
 		(exclude_from_sim no)
@@ -4862,23 +4831,13 @@
 	)
 	(text "UART_RXC"
 		(exclude_from_sim no)
-		(at 107.188 83.82 0)
+		(at 108.712 83.566 0)
 		(effects
 			(font
 				(size 0.762 0.762)
 			)
 		)
 		(uuid "3e898afb-677f-4d83-b79a-31632ab136d5")
-	)
-	(text "RF_Ant"
-		(exclude_from_sim no)
-		(at 263.144 86.106 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "4dfce0f7-9d97-436b-a6e5-4981e4ea9a64")
 	)
 	(text "Schematic by TOMAS NAVAS UBC Engineering Student \ninspired by Phil Lab's tutorial"
 		(exclude_from_sim no)
@@ -4910,16 +4869,6 @@
 		)
 		(uuid "68e0b32a-dd5d-4cd9-97c1-2fe21d824dc2")
 	)
-	(text "SWD_DIO"
-		(exclude_from_sim no)
-		(at 122.936 108.712 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "7b7599e3-a17d-4103-8cb3-57a9342defa8")
-	)
 	(text "BOOT_0"
 		(exclude_from_sim no)
 		(at 173.228 103.632 0)
@@ -4929,16 +4878,6 @@
 			)
 		)
 		(uuid "830faa0a-5a7b-4fcf-81d5-cb03f46470e5")
-	)
-	(text "SWD_RESET\n"
-		(exclude_from_sim no)
-		(at 196.088 60.452 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "864ebb5e-42e7-4b6f-8604-67e5fdb72bd0")
 	)
 	(text "JTAG connector\n"
 		(exclude_from_sim no)
@@ -4960,16 +4899,6 @@
 		)
 		(uuid "aa89d6df-88eb-430a-a911-29e7637e10d9")
 	)
-	(text "SWO_TRC\n\n"
-		(exclude_from_sim no)
-		(at 122.936 127 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "ac8e3892-0280-4103-aebe-7757e3514d24")
-	)
 	(text "STM32WB55 Bluetooth"
 		(exclude_from_sim no)
 		(at 248.158 18.796 0)
@@ -4982,26 +4911,6 @@
 			)
 		)
 		(uuid "aef30aac-565b-43b9-940d-a7a9ab41e2c2")
-	)
-	(text "USB_D+"
-		(exclude_from_sim no)
-		(at 121.666 106.172 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "ba43a257-55d8-4a89-a9dc-d0ea2b79535f")
-	)
-	(text "RF\n"
-		(exclude_from_sim no)
-		(at 172.466 96.266 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "c07f5e68-cf2b-4b11-8031-4bf08b5f7856")
 	)
 	(text "RF Front-End and U.Fl Connector\n"
 		(exclude_from_sim no)
@@ -5054,6 +4963,12 @@
 			)
 		)
 		(uuid "f24785a9-7aa6-4a86-944a-00abcae229f7")
+	)
+	(junction
+		(at 189.23 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0233f429-b8f8-4d1e-b0e3-5287e4e00ef0")
 	)
 	(junction
 		(at 44.45 38.1)
@@ -5146,12 +5061,6 @@
 		(uuid "3e6dbe84-fc7e-455b-b178-55ddd076d037")
 	)
 	(junction
-		(at 100.33 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40070f69-88dd-458d-901c-afa8f669d1d1")
-	)
-	(junction
 		(at 204.47 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5212,12 +5121,6 @@
 		(uuid "78c6e1f2-9787-4dce-ba91-34346b8f147f")
 	)
 	(junction
-		(at 189.23 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f9731c4-b831-419c-9822-e1d910d3c196")
-	)
-	(junction
 		(at 140.97 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5252,6 +5155,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8cd7bbe5-44e9-4210-9f86-ba7aba0ab145")
+	)
+	(junction
+		(at 198.12 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e565c9e-b207-446a-be85-04a32b26a7d4")
 	)
 	(junction
 		(at 204.47 128.27)
@@ -5390,12 +5299,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f21f9d7c-4f4b-4a11-bc47-7a03492c70f9")
-	)
-	(junction
-		(at 100.33 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f28efea9-f365-4563-bc7f-e4d8532aa027")
 	)
 	(no_connect
 		(at 125.73 132.08)
@@ -5693,6 +5596,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 60.96) (xy 199.39 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "201ae0ab-b41b-4b30-a610-901fb28acec3")
+	)
+	(wire
+		(pts
 			(xy 204.47 128.27) (xy 204.47 130.81)
 		)
 		(stroke
@@ -5873,6 +5786,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 81.28) (xy 199.39 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37bb6ac5-4884-4da1-91b3-4e56be758f61")
+	)
+	(wire
+		(pts
 			(xy 204.47 140.97) (xy 204.47 138.43)
 		)
 		(stroke
@@ -5943,7 +5866,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 81.28) (xy 199.39 81.28)
+			(xy 195.58 81.28) (xy 198.12 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5990,16 +5913,6 @@
 			(type default)
 		)
 		(uuid "4a4b8871-0367-4d92-9196-3a28ec3cbaf4")
-	)
-	(wire
-		(pts
-			(xy 189.23 60.96) (xy 199.39 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4abf2ef9-6ded-4dbd-a8ba-b067ac71c972")
 	)
 	(wire
 		(pts
@@ -6130,16 +6043,6 @@
 			(type default)
 		)
 		(uuid "55d62e1e-e27d-4b72-b22b-a396e630bc50")
-	)
-	(wire
-		(pts
-			(xy 100.33 151.13) (xy 100.33 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56669a3d-b1d8-4aa2-ad1b-91cd4970e0e2")
 	)
 	(wire
 		(pts
@@ -6313,16 +6216,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 153.67) (xy 100.33 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65ceacf0-c8bb-42e3-b74f-3e16a454487d")
-	)
-	(wire
-		(pts
 			(xy 171.45 88.9) (xy 181.61 88.9)
 		)
 		(stroke
@@ -6460,16 +6353,6 @@
 			(type default)
 		)
 		(uuid "6db69c8b-215c-466b-84f1-fb1f67aa6da4")
-	)
-	(wire
-		(pts
-			(xy 100.33 127) (xy 125.73 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70b45a21-3adc-4199-859c-75f39afaf06b")
 	)
 	(wire
 		(pts
@@ -7183,6 +7066,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 127) (xy 125.73 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7047321-aa94-4be7-aaf7-f5721747f2cd")
+	)
+	(wire
+		(pts
 			(xy 30.48 74.93) (xy 30.48 78.74)
 		)
 		(stroke
@@ -7393,6 +7286,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 143.51) (xy 113.03 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e55bb8d5-31ce-4802-9335-cf764182d9a9")
+	)
+	(wire
+		(pts
 			(xy 245.11 95.25) (xy 245.11 97.79)
 		)
 		(stroke
@@ -7410,6 +7313,16 @@
 			(type default)
 		)
 		(uuid "e84b0280-3aa3-431a-8cb1-686f11f9d472")
+	)
+	(wire
+		(pts
+			(xy 124.46 153.67) (xy 124.46 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec47713a-9562-4595-987a-6fd0b5f95062")
 	)
 	(wire
 		(pts
@@ -7503,6 +7416,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 153.67) (xy 124.46 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57b8d0a-3650-4618-9801-2639506fd295")
+	)
+	(wire
+		(pts
 			(xy 38.1 72.39) (xy 36.83 72.39)
 		)
 		(stroke
@@ -7530,16 +7453,6 @@
 			(type default)
 		)
 		(uuid "f8528b9c-ec4b-46dc-9135-fec0c92a3a9e")
-	)
-	(wire
-		(pts
-			(xy 100.33 127) (xy 100.33 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8643e22-4ae0-4680-845d-1963c787fc88")
 	)
 	(wire
 		(pts
@@ -7611,15 +7524,15 @@
 		)
 		(uuid "ffe386fe-b1a0-418d-9b63-c6ca9ee9a953")
 	)
-	(label "SMPSLX"
-		(at 182.9266 81.28 0)
+	(label "SWD_CLK"
+		(at 121.92 111.76 0)
 		(effects
 			(font
-				(size 0.508 0.508)
+				(size 0.762 0.762)
 			)
 			(justify left bottom)
 		)
-		(uuid "1a75bc91-b597-4e7f-8a3d-616721b331eb")
+		(uuid "1e227f78-0620-4a91-9700-4e4117c4e508")
 	)
 	(label "SMPSFB"
 		(at 171.45 93.98 0)
@@ -7631,15 +7544,115 @@
 		)
 		(uuid "202c7134-765e-46ac-8d3e-81baa0702aff")
 	)
+	(label "SWD_DIO"
+		(at 120.65 109.22 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "44b1002e-8f3c-4684-b31a-a1a754a80af7")
+	)
+	(label "RF"
+		(at 171.45 96.52 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "644f004b-dd25-4d29-a97a-2ee4f64865b0")
+	)
 	(label "SMPSLX"
-		(at 172.72 81.28 0)
+		(at 182.88 81.28 0)
 		(effects
 			(font
 				(size 0.508 0.508)
 			)
 			(justify left bottom)
 		)
-		(uuid "781be8cf-ea6c-40a5-9bb2-e49c902ff99d")
+		(uuid "8d0403cb-b755-4d83-9549-4d7c51f86675")
+	)
+	(label "USB_D-"
+		(at 113.03 104.14 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d4fd963-56ba-4fc8-8387-8181665a0e4c")
+	)
+	(label "USB_D+"
+		(at 113.03 106.68 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b6bdbe9-b871-4804-8518-6db16dd23a46")
+	)
+	(label "SWD_NRST"
+		(at 194.31 60.96 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e164de7-48b3-42b7-912e-5236b19a28bd")
+	)
+	(label "SWD_NRST"
+		(at 107.95 143.51 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4c4aa3c-3ca7-4213-8d5f-0f4d57b74e9c")
+	)
+	(label "SWO_TRC"
+		(at 124.46 133.35 90)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "d75678ed-4f74-4a54-9151-45b21ede1a0c")
+	)
+	(label "SMPSLX"
+		(at 171.45 81.28 0)
+		(effects
+			(font
+				(size 0.508 0.508)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0a30012-6186-43cd-a5ec-eb7ace2072e2")
+	)
+	(label "RF_Ant"
+		(at 262.89 86.36 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "e98b1a0c-b4d1-4ece-b6cc-0a7d26b19a09")
+	)
+	(label "RF_Match"
+		(at 199.39 96.52 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9d7dca5-aa37-4e18-8fe2-8091d315c995")
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -7867,7 +7880,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 179.07 81.28 0)
 			(effects
 				(font
@@ -7981,7 +7994,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 185.1152 138.43 0)
 			(effects
 				(font
@@ -8096,7 +8109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 39.0652 48.26 0)
 			(effects
 				(font
@@ -8275,7 +8288,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
 			(at 194.31 128.27 0)
 			(effects
 				(font
@@ -8430,6 +8443,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 198.12 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "239e2d70-a46b-4157-9753-2d1c8c7eaa68")
+		(property "Reference" "#FLG04"
+			(at 198.12 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 198.12 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 198.12 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 198.12 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6ae7ad49-2fd8-41c1-9e77-e3ca99e4f2b7")
+		)
+		(instances
+			(project ""
+				(path "/701a825f-1def-44bc-a777-d220fe0921f1"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 115.57 83.82 90)
 		(unit 1)
@@ -8454,7 +8533,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 85.598 90)
 			(effects
 				(font
@@ -8702,7 +8781,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 160.9852 31.75 0)
 			(effects
 				(font
@@ -9015,7 +9094,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Library:DLF162500LT-5028A1"
 			(at 248.92 85.09 0)
 			(effects
 				(font
@@ -9390,7 +9469,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
 			(at 217.17 128.27 0)
 			(effects
 				(font
@@ -9834,7 +9913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 63.1952 74.93 0)
 			(effects
 				(font
@@ -9949,7 +10028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 230.8352 95.25 0)
 			(effects
 				(font
@@ -10196,7 +10275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 216.8652 95.25 0)
 			(effects
 				(font
@@ -10311,7 +10390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.072 130.81 90)
 			(effects
 				(font
@@ -10426,7 +10505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 130.5052 30.48 0)
 			(effects
 				(font
@@ -10541,7 +10620,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 116.5352 48.26 0)
 			(effects
 				(font
@@ -10654,7 +10733,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_RS282G05A3"
 			(at 270.51 121.92 0)
 			(effects
 				(font
@@ -10901,7 +10980,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-0410_1x04_P1.25mm_Horizontal"
 			(at 85.09 78.74 0)
 			(effects
 				(font
@@ -11290,7 +11369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 205.4352 138.43 0)
 			(effects
 				(font
@@ -11405,7 +11484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 248.6152 134.62 0)
 			(effects
 				(font
@@ -11517,7 +11596,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 44.45 109.22 0)
 			(effects
 				(font
@@ -11677,7 +11756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 63.1952 48.26 0)
 			(effects
 				(font
@@ -11792,7 +11871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 141.9352 31.75 0)
 			(effects
 				(font
@@ -11904,7 +11983,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 106.68 95.758 90)
 			(effects
 				(font
@@ -12018,7 +12097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 31.4452 74.93 0)
 			(effects
 				(font
@@ -12199,7 +12278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.452 130.81 90)
 			(effects
 				(font
@@ -12314,7 +12393,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 75.8952 48.26 0)
 			(effects
 				(font
@@ -12561,7 +12640,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 223.52 86.36 0)
 			(effects
 				(font
@@ -12676,7 +12755,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 			(at 271.78 86.36 0)
 			(effects
 				(font
@@ -12788,7 +12867,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
 			(at 118.11 93.98 0)
 			(effects
 				(font
@@ -12910,7 +12989,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 259.08 128.778 90)
 			(effects
 				(font
@@ -13023,7 +13102,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 189.23 81.28 0)
 			(effects
 				(font
@@ -13268,7 +13347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 236.982 130.81 90)
 			(effects
 				(font
@@ -13448,7 +13527,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 83.058 90)
 			(effects
 				(font
@@ -13629,7 +13708,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 50.4952 48.26 0)
 			(effects
 				(font
@@ -13877,7 +13956,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 200.3552 90.17 0)
 			(effects
 				(font
@@ -13992,7 +14071,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 88.5952 48.26 0)
 			(effects
 				(font
@@ -14107,7 +14186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 102.5652 48.26 0)
 			(effects
 				(font
@@ -14222,7 +14301,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 190.1952 68.58 0)
 			(effects
 				(font
