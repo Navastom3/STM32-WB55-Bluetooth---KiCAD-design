@@ -50,9 +50,9 @@
 		)
 		(symbol "DLF162500LT-5028A1_1_0"
 			(pin passive line
-				(at -12.7 -1.27 0)
+				(at -11.43 -1.27 0)
 				(length 2.54)
-				(name "OUT"
+				(name "IN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -104,9 +104,9 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 -1.27 180)
+				(at 8.89 -1.27 180)
 				(length 2.54)
-				(name "IN"
+				(name "OUT"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -135,7 +135,7 @@
 				)
 			)
 			(text "2.4-2.5 GHz LPF\n"
-				(at -1.27 0.254 0)
+				(at -1.016 0.254 0)
 				(effects
 					(font
 						(size 0.762 0.762)
